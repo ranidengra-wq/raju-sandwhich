@@ -1,0 +1,6 @@
+{
+  "name": "Raju Gupshup — Churchgate, Mumbai",
+  "description": "Signature hot-pressed paninis, classic Bombay toast, and street-side food culture in Churchgate, Mumbai. Pet bhare, mann nahi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
